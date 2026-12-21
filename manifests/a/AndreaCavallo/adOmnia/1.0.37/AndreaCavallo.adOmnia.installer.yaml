@@ -1,0 +1,22 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: AndreaCavallo.adOmnia
+PackageVersion: 1.0.37
+MinimumOSVersion: 10.0.0.0
+InstallerType: nullsoft
+Scope: user
+InstallModes:
+- interactive
+- silent
+UpgradeBehavior: install
+ProductCode: adOmnia
+ReleaseDate: 2026-12-20
+Dependencies:
+  PackageDependencies:
+  - PackageIdentifier: Microsoft.EdgeWebView2Runtime
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/Andrea-Cavallo/adOmnia/releases/download/v1.0.37/adomnia-1.0.37-windows-amd64-setup.exe
+  InstallerSha256: 8F3A3F3E2859C3C0C8B4A0C16B9BC210EB0EA727924E70256F41C37B2DA1E9F5
+ManifestType: installer
+ManifestVersion: 1.28.0
